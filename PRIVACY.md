@@ -45,7 +45,7 @@
 | 在线语音识别 | 阿里云、硅基流动 | OpenAI、Google、阿里云 |
 | 声音生成、参考声音、声音搜索 | Fish Audio | Fish Audio |
 
-使用默认 DeepSeek 时，[OpenCode](https://opencode.ai/legal/privacy-policy) 将文字和必要上下文转交 DeepSeek。
+发给 DeepSeek 的内容（含审核）由 [OpenCode](https://opencode.ai/legal/privacy-policy) 转交。
 
 服务商说明：[DeepSeek](https://cdn.deepseek.com/policies/zh-CN/deepseek-privacy-policy.html)、[智谱](https://open.bigmodel.cn/terms?view=privacy)、[OpenAI](https://openai.com/policies/privacy-policy/)、[Google](https://ai.google.dev/gemini-api/terms)、[阿里云](https://www.alibabacloud.com/help/en/legal/latest/alibaba-cloud-international-website-privacy-policy)、[硅基流动](https://docs.siliconflow.cn/cn/legals/privacy-policy)、[Fish Audio](https://fish.audio/privacy/)。
 
@@ -63,15 +63,16 @@
 
 愿望和历次方案也保存在 iOS 设备。设备及账号记录均不自动到期。在许愿历史中可删除本机副本；注销账号或联系 xjwhn@qq.com 可删除服务器记录。
 
-## 皮肤商城、社区与相册发布
+## 皮肤商城与相册发布
 
-- 发布作品时，NanoMouse 服务器按账号保存名称、说明、方案、背景、字体和预览媒体。可将名称、说明、预览图、背景图和视频画面交给 OpenAI 审核。提交前可取消。审核通过后公开作者资料、作品和预览，其他用户可获取作品。
-- 帖子、图片、回复、评论和头像随账号资料公开，其他人可查看和复制。NanoMouse 在提交时接收所选媒体，保存举报和屏蔽记录以处理投诉和过滤内容。
-- 可删除自己的帖子或回复、下架作品、举报或屏蔽。下架后，已获取者仍可下载。隐私或版权申诉请将作品或帖子发至 xjwhn@qq.com。
+- 发布作品时，NanoMouse 服务器按账号保存名称、说明、方案、背景、字体和预览媒体。评论文字、作品名称和说明可发给不留存数据、不用于模型训练的 DeepSeek，以及 OpenAI 自动审核。预览图、背景图和视频画面仅发给 OpenAI 审核。提交前可取消。审核通过后公开作者资料、作品和预览，其他用户可获取作品。
+- 评论和回复通过审核后随账号资料公开。待审内容仅作者可见。公开评论、回复和头像可被他人查看和复制。NanoMouse 在提交时接收所选媒体，保存举报和屏蔽记录以处理投诉和过滤内容。
+- 发表评论或提交作品时记录 IP，用于查处滥用和封号。IP 和违规、待复核记录保留 365 天。违反规则被封号的账号，已购坚果、作品和会员权益不予退款。法定消费者权利不受影响。
+- 可删除自己的作品评论或评论回复、下架作品、举报或屏蔽。下架后，已获取者仍可下载。隐私或版权申诉请将相关作品或评论信息发至 xjwhn@qq.com。
 
 ## 账户、购买与凭据
 
-NanoMouse 服务器保存账号标识、登录会话和已核实的订阅，用于登录、确认权益和关联发布内容。注册 IP 用于查处滥用和封禁，仅限授权人员查询，注销时删除。商城与社区按访问 IP 区分中国大陆和海外内容。
+NanoMouse 服务器保存账号标识、登录会话和已核实的订阅，用于登录、确认权益和关联发布内容。注册 IP 用于查处滥用和封禁，仅限授权人员查询，注销时删除。商城按访问 IP 区分中国大陆和海外内容。
 
 - 邮箱登录：服务器保存邮箱、密码哈希和限时验证码记录，用于验证身份。
 - 通行密钥：服务器保存凭据标识和公钥以验证登录；私钥和生物特征留在凭据管理器或设备。
