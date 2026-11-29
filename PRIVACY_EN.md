@@ -45,7 +45,7 @@ We ask for permission by data type and recipient before sending. New recipients 
 | Online speech recognition | Alibaba Cloud, SiliconFlow | OpenAI, Google, Alibaba Cloud |
 | Speech generation, reference voices, voice search | Fish Audio | Fish Audio |
 
-For the default DeepSeek model, [OpenCode](https://opencode.ai/legal/privacy-policy) forwards your text and necessary context to DeepSeek.
+Content sent to DeepSeek, including for review, is forwarded by [OpenCode](https://opencode.ai/legal/privacy-policy).
 
 Provider information: [DeepSeek](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html), [Zhipu AI](https://open.bigmodel.cn/terms?view=privacy), [OpenAI](https://openai.com/policies/privacy-policy/), [Google](https://ai.google.dev/gemini-api/terms), [Alibaba Cloud](https://www.alibabacloud.com/help/en/legal/latest/alibaba-cloud-international-website-privacy-policy), [SiliconFlow](https://docs.siliconflow.cn/cn/legals/privacy-policy), [Fish Audio](https://fish.audio/privacy/).
 
@@ -63,15 +63,16 @@ NanoMouse processes wishes and recent conversation context to generate or revise
 
 Your iOS device also stores wishes and design versions. Device and account records do not expire automatically. Delete the local copy in Wish history. Delete server records by deleting the account or contacting xjwhn@qq.com.
 
-## Skin marketplace, community, and publishing from Photos
+## Skin marketplace and publishing from Photos
 
-- When you publish a skin, NanoMouse servers store its title, description, scheme, backgrounds, fonts and preview media under your account. Titles, descriptions, preview and background images and video frames may be sent to OpenAI for moderation. You may cancel before submission. Once approved, your profile, work and previews are public and others can obtain the skin.
-- Posts, images, replies, comments and avatars are public with your profile and can be viewed and copied. NanoMouse receives selected media on submission and stores reports and blocks to handle complaints and filter content.
-- You can delete your posts or replies, withdraw a skin, report content or block users. Existing owners can still download withdrawn skins. For privacy or copyright complaints, identify the skin or post in an email to xjwhn@qq.com.
+- When you publish a skin, NanoMouse servers store its title, description, scheme, backgrounds, fonts and preview media under your account. Comment text, work titles and descriptions may be sent for automated review to DeepSeek, which keeps no data and does not use it for training, and to OpenAI. Only OpenAI receives preview images, backgrounds and video frames for review. You may cancel before submission. Once approved, your profile, work and previews are public and others can obtain the skin.
+- Approved comments, replies and avatars are public with your profile and can be viewed and copied. Only the author can see a pending comment. NanoMouse receives selected media on submission and stores reports and blocks to handle complaints and filter content.
+- We record your IP address when you post a comment or submit a work to investigate abuse and enforce bans. IP addresses, violation records and records awaiting review are kept for 365 days. If your account is banned for a violation, purchased Nuts, works and membership benefits are non-refundable. Statutory consumer rights are unaffected.
+- You can delete your marketplace comments or replies, withdraw a skin, report content or block users. Existing owners can still download withdrawn skins. For privacy or copyright complaints, identify the skin or comment in an email to xjwhn@qq.com.
 
 ## Accounts, purchases, and credentials
 
-NanoMouse servers store account IDs, sessions and verified subscriptions for sign-in, entitlements and published content. Authorized staff can use the registration IP to investigate abuse and enforce bans. It is deleted with the account. Marketplace and community content varies by the mainland China or overseas region of the visiting IP.
+NanoMouse servers store account IDs, sessions and verified subscriptions for sign-in, entitlements and published content. Authorized staff can use the registration IP to investigate abuse and enforce bans. It is deleted with the account. Marketplace content varies by the mainland China or overseas region of the visiting IP.
 
 - Email sign-in: The server stores your email, password hash and time-limited verification records to verify your identity.
 - Passkeys: The server stores the credential ID and public key for sign-in. The private key and biometric data stay with your credential manager or device.
