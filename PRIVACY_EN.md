@@ -1,116 +1,30 @@
 # Privacy Policy
 
-**Last updated November 26, 2026** · [中文](PRIVACY.md)
+**Last updated November 29, 2026** · [中文](PRIVACY.md)
 
-## Overview
+## On-device data
 
-NanoMouse is an open-source, cross-platform input method application. This policy explains how data is handled under different feature modes.
+Ordinary typing is processed on your device. Dictation history and your manual dictionary stay on the device and can be deleted in the app. Online service keys and settings are stored on the device. When diary mode is on, committed text is saved by date on the device. Turning it off stops recording.
 
-## Data Processing Principles
+The microphone is used for dictation, conversation translation and reference recordings. No-window standby keeps the microphone active and discards idle audio until dictation starts. Turning off standby stops capture. Other floating modes do not record while idle. Offline dictation runs on-device. Apple handles system dictation. Online dictation sends recordings to your chosen provider for transcription. Online text editing sends transcripts to your chosen provider for rewriting or translation.
 
-- The App uses local processing by default.
-- The App does not upload your data to NanoMouse-operated servers for ads or
-  analytics.
-- When you use online AI and consent to sharing, content is forwarded through
-  NanoMouse or sent directly to the third-party service you configure.
+## Device permissions
 
-## What Data Is Processed
+- Location is used to request local weather from Apple Weather. A fixed city needs no location access.
+- The camera and photo library are used to take, import or save pictures and select media for publication.
+- Face ID or your device passcode protects your diary and clipboard history on the device.
+- Paired devices sync slots, clipboard history and attachments over the local network. Input schemes uploaded from a browser are stored on the receiving device.
+- Product notifications cover updates, announcements and service status. If you sign in and allow notifications, NanoMouse links the push token to your account for marketplace sales, reviews, comments and replies. Notifications may show a work title and comment excerpt. Signing out, disabling notifications or deleting the account disables or removes the link.
 
-### 1) Keyboard Input Content
+## Keyboard access and sync
 
-- Regular text input is processed locally by default.
-- The App does not include third-party ad SDKs.
-- The App does not include third-party analytics SDKs.
+If enabled, Apple iCloud stores selected configurations, dictionaries, Byte Paste content and attachments for syncing between your devices. You can turn sync off in Settings. [iCloud terms](https://www.apple.com/legal/internet-services/icloud/)
 
-### 2) Voice Dictation (ASR)
+Full Access enables keyboard sync, haptics and system text replacements. Your birthday stays on the device to display your zodiac sign and days lived in the widget.
 
-The microphone is used for dictation, conversation translation, reference recordings,
-and voice standby that you explicitly start. Compact and standard floating modes
-do not capture idle audio. The no-window mode keeps the microphone active with
-the system microphone indicator; idle buffers are discarded without saving.
-Recognition begins when you start dictation. Disabling standby stops this capture.
+## Online AI permission
 
-The App supports multiple speech recognition routes. The actual data flow is
-based on your settings:
-
-- **Apple Speech**: Processed by Apple system speech capabilities.
-- **Offline speech recognition**: Processed on-device with local models.
-- **Online ASR**: If you enable online engine mode, audio is sent to the ASR
-  provider (or proxy endpoint) you configure.
-
-### 3) AI Text Editing (LLM)
-
-- If you enable AI processing, recognized text is sent to the LLM provider (or
-  proxy endpoint) you configure for structuring, rewriting, or translation.
-- If this feature is disabled, text is not sent to online LLM processing.
-
-### 4) API Keys and Configuration
-
-- Online ASR/LLM API keys are stored in iOS Keychain (per-provider buckets).
-- Model name, Base URL, and feature toggles are stored in local app settings.
-- By default, the App does not upload your API keys to NanoMouse-operated
-  servers.
-
-### 5) Voice History and Manual Dictionary
-
-- Voice history and manual dictionary entries are stored locally on your device.
-- You can clear history and dictionary entries in the app.
-
-### 6) Weather, Location, Photos, Camera, Diary, and Local Network
-
-- **Weather and location**: If you choose current-location weather for the
-  keyboard weather indicator, the App requests location permission and uses
-  Apple Weather for weather data. Fixed-city weather does not require your
-  current location.
-- **Photos and camera**: The App requests camera or photo permissions when
-  you take a photo in Byte Paste, import images from Photos, or export images
-  to your photo library. Photo selection for publishing is described below.
-- **Diary protection**: When you view diary content, the App may use Face ID or
-  the device passcode for on-device authentication.
-- **Local network**: When you upload or manage input schema files through a
-  browser, the App uses local network capability so devices on the same network
-  can connect to the local service.
-- **Product notifications**: The App requests notification permission only when
-  you enable product notifications in the app, for product updates, important
-  announcements, and service status notices.
-- **Account activity notifications**: When you have allowed notifications and
-  are signed in to a NanoMouse account, the App links the push device token
-  assigned by the system to your account, to
-  tell you about skin marketplace sales, review results, comments and replies,
-  and community replies. A notification may include a work title and a short
-  excerpt of a comment. The link stops being used or is deleted when you sign
-  out, turn off notifications in Settings, or delete your account.
-
-## iCloud Sync
-
-If you enable iCloud sync:
-
-- Keyboard configs and dictionary data can sync across your devices via Apple
-  iCloud.
-- Related data is managed by Apple under its own terms:
-  [iCloud Terms](https://www.apple.com/legal/internet-services/icloud/)
-- You can disable iCloud sync at any time.
-
-## Full Access Permission
-
-The App requests "Full Access" for keyboard capabilities, including:
-
-- iCloud sync for configs and dictionary
-- Haptic feedback
-- Reading iOS system text replacement shortcuts
-
-Even with Full Access enabled, the App does not upload your data to
-NanoMouse-operated servers for ads or analytics.
-
-## Online AI: disclosure before permission
-
-Before first sending a category of data to a group of recipients, the app explains the data, purpose, recipients, and their privacy information, and asks for your affirmative permission. Text, online speech recognition, speech generation, reference audio, and voice searches have separate permissions. Allowing text-to-speech does not authorize uploading reference audio.
-
-Launching the app does not request these five AI permissions. When an online feature needs to send data without an existing permission, the app automatically displays the relevant disclosure. A keyboard request automatically opens that disclosure in the main app, without requiring navigation through settings. Declining or closing does not send the content; the next use automatically asks again.
-
-You can revoke AI permissions under **Settings → General → View Privacy & Permissions → AI Data Permissions**. Declining does not affect ordinary typing, offline recognition, or purchased clipboard slots. Changes to the recipients, data category, or disclosure version presented in the app require new permission. The corresponding content is not sent before permission is obtained.
-
-The app and keyboard store your consent on this device. The record contains recipient information, the data category, and disclosure version, never your text, audio, or API keys. Revocation prevents new transfers; it cannot undo completed transfers.
+We ask for permission by data type and recipient before sending. New recipients or changes to the data type or disclosure require renewed consent. The permission record stays on-device and contains the recipients, data category and disclosure version. Revoke permission in Privacy & Permissions under AI Data Permissions. Revocation applies to future transfers.
 
 ### Data and purposes
 
@@ -125,83 +39,49 @@ The app and keyboard store your consent on this device. The record contains reci
 
 **NanoMouse online services:** With your permission, NanoMouse shares the submitted content with providers listed on the permission screen. Data may be processed in mainland China, Japan, or elsewhere. We ask again before adding a recipient.
 
-Disclosures and permission are specific to the China or overseas service region in use and the data category. Providers exclusive to the other region are excluded:
-
 | Data category | China region | Overseas region |
 | --- | --- | --- |
 | Text processing | DeepSeek, OpenAI, Google, Alibaba Cloud, Zhipu AI, SiliconFlow | DeepSeek, OpenAI, Google |
 | Online speech recognition | Alibaba Cloud, SiliconFlow | OpenAI, Google, Alibaba Cloud |
 | Speech generation, reference voices, voice search | Fish Audio | Fish Audio |
 
-When the default DeepSeek model is used, a [relay service](https://opencode.ai/legal/privacy-policy) forwards your submitted text and necessary context to DeepSeek for processing. Some rewrite and translation requests in the China region use Zhipu AI or SiliconFlow. OpenAI processes text for GPT models. Google processes text for Gemini and Gemma models. If you have not chosen a model for a task, its default model is used. The region identifies the NanoMouse service you connect to. Processing may take place elsewhere.
-
-After a region change, a region without existing permission requires permission before content is sent.
+For the default DeepSeek model, [OpenCode](https://opencode.ai/legal/privacy-policy) forwards your text and necessary context to DeepSeek.
 
 Provider information: [DeepSeek](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html), [Zhipu AI](https://open.bigmodel.cn/terms?view=privacy), [OpenAI](https://openai.com/policies/privacy-policy/), [Google](https://ai.google.dev/gemini-api/terms), [Alibaba Cloud](https://www.alibabacloud.com/help/en/legal/latest/alibaba-cloud-international-website-privacy-policy), [SiliconFlow](https://docs.siliconflow.cn/cn/legals/privacy-policy), [Fish Audio](https://fish.audio/privacy/).
 
-**Your own API key or custom endpoint:** The app sends the corresponding content and required API key directly to the configured address. The permission screen identifies the actual destination domain. For custom proxies, verify the operator, any onward recipients, and their complete data practices. Ordinary requests using your own key do not pass through NanoMouse's AI relay.
+**Your key or custom address:** Content and the required key go directly to the address you configure. A proxy and its providers may receive the data.
 
-### Third-party protection and retention
+### Retention and deletion
 
-NanoMouse requires third parties entrusted with user data to provide protection at least equivalent to this policy and applicable privacy requirements, including defined purposes, appropriate security, access restrictions, and retention and deletion rules. Before enabling a managed route, we must verify the applicable service terms, account settings, and data processing agreement. A route that cannot meet those conditions must not process personal data. User permission does not override a provider's restrictions.
+Our processors must provide protection equivalent to this policy. Their privacy terms describe retention and deletion.
 
-Provider retention periods, legal preservation, and deletion procedures depend on the applicable terms. Before using your own key or proxy, verify that the service permits processing the content you intend to send and review its data protection practices.
+Except for AI Wish, NanoMouse does not keep long-term copies of AI requests, recordings, reference audio or results. For authentication, usage accounting, troubleshooting and abuse prevention, NanoMouse servers store account and request IDs, times, provider, model, status, usage, latency and charges. Request records normally last 30 days and daily usage records 400 days. Security, disputes or legal obligations may require longer retention.
 
-Except for AI Wish conversations described below, NanoMouse does not archive request text, recordings, reference audio, or AI output as persistent business content. For authentication, quotas, troubleshooting, and abuse prevention, the service records account identifiers, request IDs, time, provider/model, status, character or token usage, latency, and cost statistics, without storing content bodies in these usage records. Routine request records are retained for 30 days by default and daily usage records for 400 days. Security, disputes, or legal obligations may require appropriate additional retention.
+### AI Wish
 
-### AI Wish conversation history
+NanoMouse processes wishes and recent conversation context to generate or revise keyboard designs. In versions displaying the storage notice, new wishes, designs, replies (including automatic revisions), timestamps and status are saved in your NanoMouse account. Authorized staff may review them to improve design generation. Other users cannot see them. Older device histories are not uploaded in bulk.
 
-When you use an AI Wish screen that displays the history notice, the wish you send and recent context from that conversation are used to generate a keyboard appearance. NanoMouse stores newly submitted wishes that enter the generation process, the appearance changes returned by the AI, timestamps, and request status under your account and conversation. Follow-up wishes stay in the same thread. Automatic repair attempts and their replies are labeled and saved. Authorized team members can review the conversations to understand how people describe effects and how the model responds, and to improve the shared appearance glossary and its prompts. Other users cannot browse your conversations. Existing on-device conversations are not uploaded in bulk.
-
-On iOS, your device stores your wishes and each generated design. Versions displaying this notice have no conversation count limit or automatic expiration. You can delete a conversation from this device in AI Wish history. The server copy is separate and has no automatic expiration. Deleting your NanoMouse account deletes its server conversations. You can also request deletion of server records at xjwhn@qq.com.
+Your iOS device also stores wishes and design versions. Device and account records do not expire automatically. Delete the local copy in Wish history. Delete server records by deleting the account or contacting xjwhn@qq.com.
 
 ## Skin marketplace, community, and publishing from Photos
 
-- **Publishing skins.** When you submit or update a skin, NanoMouse receives its title, description, scheme files, included backgrounds and fonts, and any preview images, animations, or videos you attach. Submissions are linked to your account. After approval, others can view the listing, your public author profile and previews, and obtain the skin under the marketplace terms. To check for prohibited content, NanoMouse may send the title, description, preview or background images, or selected video frames to OpenAI for moderation. You can review the publishing terms before submitting, or cancel.
-- **Posts, replies, and comments.** NanoMouse associates the boards, posts, images, replies, and marketplace comments you submit with your account. Once published, other people can view and copy this content. NanoMouse also stores reports and block relationships to investigate complaints and filter content.
-- **Choosing media.** You choose which items from Photos to attach to a forum post, use as a marketplace preview, or use as your avatar. NanoMouse receives those items when you submit the post or skin or save your profile. Your avatar appears on your public profile.
-- **Removal and complaints.** You can delete your own forum posts or replies, withdraw a skin, report content, or block a user. Withdrawing a skin stops new acquisitions. Existing owners may still download it. For privacy or copyright complaints, contact xjwhn@qq.com and identify the listing or post.
+- When you publish a skin, NanoMouse servers store its title, description, scheme, backgrounds, fonts and preview media under your account. Titles, descriptions, preview and background images and video frames may be sent to OpenAI for moderation. You may cancel before submission. Once approved, your profile, work and previews are public and others can obtain the skin.
+- Posts, images, replies, comments and avatars are public with your profile and can be viewed and copied. NanoMouse receives selected media on submission and stores reports and blocks to handle complaints and filter content.
+- You can delete your posts or replies, withdraw a skin, report content or block users. Existing owners can still download withdrawn skins. For privacy or copyright complaints, identify the skin or post in an email to xjwhn@qq.com.
 
 ## Accounts, purchases, and credentials
 
-Permanent clipboard-slot unlocks can be purchased and restored through the App Store without registering a NanoMouse account.
+NanoMouse servers store account IDs, sessions and verified subscriptions for sign-in, entitlements and published content. Authorized staff can use the registration IP to investigate abuse and enforce bans. It is deleted with the account. Marketplace and community content varies by the mainland China or overseas region of the visiting IP.
 
-Your account lets you sign in, manage online services and subscriptions, and publish to the marketplace or community. NanoMouse stores an account identifier, login sessions, and verified subscription associations. The information used for sign-in depends on your choice.
+- Email sign-in: The server stores your email, password hash and time-limited verification records to verify your identity.
+- Passkeys: The server stores the credential ID and public key for sign-in. The private key and biometric data stay with your credential manager or device.
+- Third-party sign-in: Apple, Google, LINE, Microsoft or GitHub provides an account ID. Apple or Google may also provide an email address. The provider handles your password. Where automatic revocation is supported, NanoMouse sends Apple a one-time authorization code and stores the returned credential encrypted to revoke access on account deletion. You can also revoke access in your Apple Account.
 
-At registration, NanoMouse records the connection IP address to investigate automated registrations and abuse and enforce bans. Only authorized administrators can look it up. It is deleted with the account. Marketplace and community content is shown according to the mainland China or overseas region of the visiting IP address.
+Apple handles in-app purchases and payment-card details. Permanent slot unlocks can be purchased or restored without an account. Delete the account on the account page or email us to exercise your data rights. Cancel subscriptions separately in Apple’s subscription settings. NanoMouse retains a trial record to prevent repeat trials.
 
+## Your choices
 
-- **Email.** We send a verification code to your address when you register. The server stores your address, a password hash, and a time-limited verification record.
-- **Passkeys.** The server stores a credential identifier and public key to verify sign-in signatures. Your credential manager holds the private key. NanoMouse does not receive your Face ID or fingerprint data.
-- **Apple and other sign-in providers.** You authorize the provider, and NanoMouse uses the account identifier it returns to create or link your account. Google, LINE, Microsoft, or GitHub may be available, depending on which providers are enabled. Apple or Google may also provide an email address. The sign-in provider handles your password for that service. Versions that support automatic revocation send Apple a one-time sign-in code, store the credential Apple returns in encrypted form, and use it to revoke access when you delete your account. You can also stop using NanoMouse in your Apple Account.
-
-The App Store processes in-app purchases. NanoMouse does not receive payment-card details. You can delete your NanoMouse account on its account page or contact us about a data request. To cancel an App Store subscription, use Apple’s subscription settings separately.
-
-## Third-Party Services
-
-When corresponding features are enabled, the App may interact with:
-
-- Apple services and system frameworks (Speech, iCloud/CloudKit, WeatherKit,
-  notifications, location, Photos, and camera permission frameworks)
-- Providers identified in the AI permission disclosures above and services you configure
-
-Data handling by those providers is governed by their own privacy policies.
-
-## Your Controls
-
-You can, at any time:
-
-- Revoke AI sharing permission in Privacy & Permissions → AI Data Permissions
-- Disable online ASR engine
-- Disable AI processing (LLM)
-- Remove or replace API keys
-- Clear voice history
-- Manage manual dictionary entries
-- Disable iCloud sync
-- Disable the weather indicator or use a fixed city instead
-- Disable product notifications
-- Revoke camera, photo, location, microphone, speech recognition, notification,
-  and other permissions in System Settings
+You can disable online processing, iCloud, weather and notifications, replace keys, clear dictation history and dictionaries, or revoke device permissions in system settings.
 
 ## Children's Privacy
 
@@ -210,12 +90,9 @@ collect personal information from children.
 
 ## Contact
 
-If you have questions about this policy, please contact us:
-
 - Email: nanomouse.official@gmail.com
 - GitHub Issues: https://github.com/xjwhnxjwhn/nanomouse/issues
 
 ## Policy Updates
 
-We may update this policy from time to time. Any changes will be posted on this
-page with an updated "Last Updated" date.
+Policy changes are posted and dated on this page.
