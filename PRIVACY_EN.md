@@ -1,6 +1,6 @@
 # Privacy Policy
 
-**Last updated November 29, 2026** · [中文](PRIVACY.md)
+**Last updated December 3, 2026** · [中文](PRIVACY.md)
 
 ## On-device data
 
@@ -22,9 +22,17 @@ If enabled, Apple iCloud stores selected configurations, dictionaries, Byte Past
 
 Full Access enables keyboard sync, haptics and system text replacements. Your birthday stays on the device to display your zodiac sign and days lived in the widget.
 
+## Mainland China
+
+In mainland China:
+
+- Online AI is not offered, including text rewriting and translation, online speech recognition, speech generation and AI Wish.
+- Voice input uses Apple speech recognition or on-device recognition, and translation uses Apple Translation.
+- The skin marketplace is not offered: no browsing, publishing, comments, follows, Nut purchases or author earnings. Purchased schemes and official effects can still be downloaded.
+
 ## Online AI permission
 
-We ask for permission by data type and recipient before sending. New recipients or changes to the data type or disclosure require renewed consent. The permission record stays on-device and contains the recipients, data category and disclosure version. Revoke permission in Privacy & Permissions under AI Data Permissions. Revocation applies to future transfers.
+This section applies outside mainland China. We ask for permission by data type and recipient before sending. New recipients or changes to the data type or disclosure require renewed consent. The permission record stays on-device and contains the recipients, data category and disclosure version. Revoke permission in Privacy & Permissions under AI Data Permissions. Revocation applies to future transfers.
 
 ### Data and purposes
 
@@ -39,15 +47,13 @@ We ask for permission by data type and recipient before sending. New recipients 
 
 **NanoMouse online services:** With your permission, NanoMouse shares the submitted content with providers listed on the permission screen. Data may be processed in mainland China, Japan, or elsewhere. We ask again before adding a recipient.
 
-| Data category | China region | Overseas region |
-| --- | --- | --- |
-| Text processing | DeepSeek, OpenAI, Google, Alibaba Cloud, Zhipu AI, SiliconFlow | DeepSeek, OpenAI, Google |
-| Online speech recognition | Alibaba Cloud, SiliconFlow | OpenAI, Google, Alibaba Cloud |
-| Speech generation, reference voices, voice search | Fish Audio | Fish Audio |
+| Data category | Recipients |
+| --- | --- |
+| Text processing | DeepSeek, OpenCode, OpenAI, Google |
+| Online speech recognition | OpenAI, Google, Alibaba Cloud |
+| Speech generation, reference voices, voice search | Fish Audio |
 
-Content sent to DeepSeek, including for review, is forwarded by [OpenCode](https://opencode.ai/legal/privacy-policy).
-
-Provider information: [DeepSeek](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html), [Zhipu AI](https://open.bigmodel.cn/terms?view=privacy), [OpenAI](https://openai.com/policies/privacy-policy/), [Google](https://ai.google.dev/gemini-api/terms), [Alibaba Cloud](https://www.alibabacloud.com/help/en/legal/latest/alibaba-cloud-international-website-privacy-policy), [SiliconFlow](https://docs.siliconflow.cn/cn/legals/privacy-policy), [Fish Audio](https://fish.audio/privacy/).
+Provider information: [DeepSeek](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html), [OpenCode](https://opencode.ai/legal/privacy-policy), [Zhipu AI](https://open.bigmodel.cn/terms?view=privacy), [OpenAI](https://openai.com/policies/privacy-policy/), [Google](https://ai.google.dev/gemini-api/terms), [Alibaba Cloud](https://www.alibabacloud.com/help/en/legal/latest/alibaba-cloud-international-website-privacy-policy), [Fish Audio](https://fish.audio/privacy/).
 
 **Your key or custom address:** Content and the required key go directly to the address you configure. A proxy and its providers may receive the data.
 
@@ -61,22 +67,24 @@ Except for AI Wish, NanoMouse does not keep long-term copies of AI requests, rec
 
 NanoMouse processes wishes and recent conversation context to generate or revise keyboard designs. In versions displaying the storage notice, new wishes, designs, replies (including automatic revisions), timestamps and status are saved in your NanoMouse account. Authorized staff may review them to improve design generation. Other users cannot see them. Older device histories are not uploaded in bulk.
 
-Your iOS device also stores wishes and design versions. Device and account records do not expire automatically. Delete the local copy in Wish history. Delete server records by deleting the account or contacting xjwhn@qq.com.
+Your iOS device also stores wishes and design versions. Device and account records do not expire automatically. Delete the local copy in Wish history. Delete server records by deleting the account or contacting nanomouse.official@gmail.com.
 
 ## Skin marketplace and publishing from Photos
 
-- When you publish a skin, NanoMouse servers store its title, description, scheme, backgrounds, fonts and preview media under your account. Comment text, work titles and descriptions may be sent for automated review to DeepSeek, which keeps no data and does not use it for training, and to OpenAI. Preview images, backgrounds and video frames may be sent to Zhipu AI and OpenAI for review. You may cancel before submission. Once approved, your profile, work and previews are public and others can obtain the skin.
+This section applies outside mainland China.
+
+- When you publish a skin, NanoMouse servers store its title, description, scheme, backgrounds, fonts and preview media under your account. Comment text, work titles and descriptions may be sent for automated review to DeepSeek (which keeps no data and does not use it for training), OpenCode and OpenAI. Preview images, backgrounds and video frames may be sent to Zhipu AI and OpenAI for review. You may cancel before submission. Once approved, your profile, work and previews are public and others can obtain the skin.
 - Approved comments, replies and avatars are public with your profile and can be viewed and copied. Only the author can see a pending comment. NanoMouse receives selected media on submission and stores reports and blocks to handle complaints and filter content.
 - We record your IP address when you post a comment or submit a work to investigate abuse and enforce bans. IP addresses, violation records and records awaiting review are kept for 365 days. If your account is banned for a violation, purchased Nuts, works and membership benefits are non-refundable. Statutory consumer rights are unaffected.
-- You can delete your marketplace comments or replies, withdraw a skin, report content or block users. Existing owners can still download withdrawn skins. For privacy or copyright complaints, identify the skin or comment in an email to xjwhn@qq.com.
+- You can delete your marketplace comments or replies, withdraw a skin, report content or block users. Existing owners can still download withdrawn skins. For privacy or copyright complaints, identify the skin or comment in an email to nanomouse.official@gmail.com.
 
 ## Accounts, purchases, and credentials
 
-NanoMouse servers store account IDs, sessions and verified subscriptions for sign-in, entitlements and published content. Authorized staff can use the registration IP to investigate abuse and enforce bans. It is deleted with the account. Marketplace content varies by the mainland China or overseas region of the visiting IP.
+NanoMouse servers store account IDs, sessions and verified subscriptions for sign-in, entitlements and published content. Authorized staff can use the registration IP to investigate abuse and enforce bans. It is deleted with the account.
 
 - Email sign-in: The server stores your email, password hash and time-limited verification records to verify your identity.
 - Passkeys: The server stores the credential ID and public key for sign-in. The private key and biometric data stay with your credential manager or device.
-- Third-party sign-in: Apple, Google, LINE, Microsoft or GitHub provides an account ID. Apple or Google may also provide an email address. The provider handles your password. Where automatic revocation is supported, NanoMouse sends Apple a one-time authorization code and stores the returned credential encrypted to revoke access on account deletion. You can also revoke access in your Apple Account.
+- Third-party sign-in: Apple, Google, LINE, Microsoft or GitHub provides an account ID. Apple or Google may also provide an email address. The provider handles your password. With Sign in with Apple, NanoMouse stores, encrypted, the credential needed to revoke access, and revokes it on account deletion. You can also revoke access in your Apple Account.
 
 Apple handles in-app purchases and payment-card details. Permanent slot unlocks can be purchased or restored without an account. Delete the account on the account page or email us to exercise your data rights. Cancel subscriptions separately in Apple’s subscription settings. NanoMouse retains a trial record to prevent repeat trials.
 

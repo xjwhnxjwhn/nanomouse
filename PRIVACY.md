@@ -1,6 +1,6 @@
 # 隐私政策
 
-**最后更新日期：2026年11月29日**　[English](PRIVACY_EN.md)
+**最后更新日期：2026年12月3日**　[English](PRIVACY_EN.md)
 
 ## 本机数据
 
@@ -22,9 +22,17 @@
 
 键盘完全访问用于同步、触觉反馈和系统文本替换。生日仅存本机，供小组件显示星座和天数。
 
+## 中国大陆
+
+在中国大陆：
+
+- 不提供在线 AI，包括文字改写与翻译、在线语音识别、声音生成和 AI 许愿。
+- 语音输入使用 Apple 系统语音识别或本机识别，翻译使用 Apple 系统翻译。
+- 不提供皮肤商城的浏览、发布、评论、关注、坚果购买和作者收益。已购方案和官方特效可下载。
+
 ## 在线 AI 授权
 
-发送前按数据类型和接收方征求同意。新增接收方或更改数据类型、授权说明后需重新同意。授权记录仅存本机，含接收方、数据类型和说明版本。可在“隐私与权限说明”的“AI 数据授权”中撤回，撤回仅适用于今后的发送。
+本节适用于中国大陆以外的地区。发送前按数据类型和接收方征求同意。新增接收方或更改数据类型、授权说明后需重新同意。授权记录仅存本机，含接收方、数据类型和说明版本。可在“隐私与权限说明”的“AI 数据授权”中撤回，撤回仅适用于今后的发送。
 
 ### 发送哪些数据、用于什么
 
@@ -39,15 +47,13 @@
 
 **NanoMouse 在线服务**：你同意后，NanoMouse 将本次内容交给授权界面所列服务商处理。数据可能在中国大陆、日本或其他地区处理。新增接收方前会再次征求你的同意。
 
-| 数据类型 | 中国区域 | 海外区域 |
-| --- | --- | --- |
-| 文字处理 | DeepSeek、OpenAI、Google、阿里云、智谱、硅基流动 | DeepSeek、OpenAI、Google |
-| 在线语音识别 | 阿里云、硅基流动 | OpenAI、Google、阿里云 |
-| 声音生成、参考声音、声音搜索 | Fish Audio | Fish Audio |
+| 数据类型 | 接收方 |
+| --- | --- |
+| 文字处理 | DeepSeek、OpenCode、OpenAI、Google |
+| 在线语音识别 | OpenAI、Google、阿里云 |
+| 声音生成、参考声音、声音搜索 | Fish Audio |
 
-发给 DeepSeek 的内容（含审核）由 [OpenCode](https://opencode.ai/legal/privacy-policy) 转交。
-
-服务商说明：[DeepSeek](https://cdn.deepseek.com/policies/zh-CN/deepseek-privacy-policy.html)、[智谱](https://open.bigmodel.cn/terms?view=privacy)、[OpenAI](https://openai.com/policies/privacy-policy/)、[Google](https://ai.google.dev/gemini-api/terms)、[阿里云](https://www.alibabacloud.com/help/en/legal/latest/alibaba-cloud-international-website-privacy-policy)、[硅基流动](https://docs.siliconflow.cn/cn/legals/privacy-policy)、[Fish Audio](https://fish.audio/privacy/)。
+服务商说明：[DeepSeek](https://cdn.deepseek.com/policies/zh-CN/deepseek-privacy-policy.html)、[OpenCode](https://opencode.ai/legal/privacy-policy)、[智谱](https://open.bigmodel.cn/terms?view=privacy)、[OpenAI](https://openai.com/policies/privacy-policy/)、[Google](https://ai.google.dev/gemini-api/terms)、[阿里云](https://www.alibabacloud.com/help/en/legal/latest/alibaba-cloud-international-website-privacy-policy)、[Fish Audio](https://fish.audio/privacy/)。
 
 **自带密钥或自定义地址**：内容和密钥直接发往你配置的地址。使用代理时，代理及其服务商可接收数据。
 
@@ -61,22 +67,24 @@
 
 为生成和修改外观，NanoMouse 处理愿望和近期对话。在显示保存提示的版本中，新愿望、生成方案、回复（含自动修正）、时间和状态存于 NanoMouse 账号。授权人员可查看以改进外观生成，其他用户不可见。设备上的旧历史不会批量上传。
 
-愿望和历次方案也保存在 iOS 设备。设备及账号记录均不自动到期。在许愿历史中可删除本机副本；注销账号或联系 xjwhn@qq.com 可删除服务器记录。
+愿望和历次方案也保存在 iOS 设备。设备及账号记录均不自动到期。在许愿历史中可删除本机副本；注销账号或联系 nanomouse.official@gmail.com 可删除服务器记录。
 
 ## 皮肤商城与相册发布
 
-- 发布作品时，NanoMouse 服务器按账号保存名称、说明、方案、背景、字体和预览媒体。评论文字、作品名称和说明可发给不留存数据、不用于模型训练的 DeepSeek，以及 OpenAI 自动审核。预览图、背景图和视频画面可发给智谱和 OpenAI 审核。提交前可取消。审核通过后公开作者资料、作品和预览，其他用户可获取作品。
+本节适用于中国大陆以外的地区。
+
+- 发布作品时，NanoMouse 服务器按账号保存名称、说明、方案、背景、字体和预览媒体。评论文字、作品名称和说明可发给 DeepSeek（不留存数据、不用于模型训练）、OpenCode 和 OpenAI 自动审核。预览图、背景图和视频画面可发给智谱和 OpenAI 审核。提交前可取消。审核通过后公开作者资料、作品和预览，其他用户可获取作品。
 - 评论和回复通过审核后随账号资料公开。待审内容仅作者可见。公开评论、回复和头像可被他人查看和复制。NanoMouse 在提交时接收所选媒体，保存举报和屏蔽记录以处理投诉和过滤内容。
 - 发表评论或提交作品时记录 IP，用于查处滥用和封号。IP 和违规、待复核记录保留 365 天。违反规则被封号的账号，已购坚果、作品和会员权益不予退款。法定消费者权利不受影响。
-- 可删除自己的作品评论或评论回复、下架作品、举报或屏蔽。下架后，已获取者仍可下载。隐私或版权申诉请将相关作品或评论信息发至 xjwhn@qq.com。
+- 可删除自己的作品评论或评论回复、下架作品、举报或屏蔽。下架后，已获取者仍可下载。隐私或版权申诉请将相关作品或评论信息发至 nanomouse.official@gmail.com。
 
 ## 账户、购买与凭据
 
-NanoMouse 服务器保存账号标识、登录会话和已核实的订阅，用于登录、确认权益和关联发布内容。注册 IP 用于查处滥用和封禁，仅限授权人员查询，注销时删除。商城按访问 IP 区分中国大陆和海外内容。
+NanoMouse 服务器保存账号标识、登录会话和已核实的订阅，用于登录、确认权益和关联发布内容。注册 IP 用于查处滥用和封禁，仅限授权人员查询，注销时删除。
 
 - 邮箱登录：服务器保存邮箱、密码哈希和限时验证码记录，用于验证身份。
 - 通行密钥：服务器保存凭据标识和公钥以验证登录；私钥和生物特征留在凭据管理器或设备。
-- 第三方登录：Apple、Google、LINE、Microsoft 或 GitHub 向 NanoMouse 提供账号标识，Apple 或 Google 也可能提供邮箱。密码由登录服务商处理。支持自动撤销时，NanoMouse 向 Apple 发送一次性授权码，加密保存返回的凭据，注销时用于撤销授权。也可在 Apple 账号中自行撤销。
+- 第三方登录：Apple、Google、LINE、Microsoft 或 GitHub 向 NanoMouse 提供账号标识，Apple 或 Google 也可能提供邮箱。密码由登录服务商处理。使用 Apple 登录时，NanoMouse 加密保存撤销授权所需的凭据，注销时撤销授权。也可在 Apple 账号中自行撤销。
 
 Apple 处理内购和银行卡信息。永久格子解锁可免账号购买或恢复。可在账户页注销或联系下方邮箱行使数据权利。注销后须另行在 Apple 订阅设置中取消订阅。为防重复试用，NanoMouse 保留原试用标记。
 

@@ -4,7 +4,7 @@ NanoMouse is a Rime and AI keyboard for iPhone and iPad, with a companion Mac wo
 
 [简体中文](./README.md) · [App Store](https://apps.apple.com/app/id6757662900) · [International website](https://nanomouse.2nori.com/) · [China website](https://nanomouse.top/zh-Hans/) · [Feature reference](https://nanomouse.2nori.com/features/) · [Privacy policy](https://nanomouse.2nori.com/privacy)
 
-> Verified November 6, 2026. The public App Store version is 3.4.7; cloud membership services have been updated. Client-only 3.4.8 capabilities are not presented as already released. Features and interfaces vary by device, OS, region and version.
+> Features and interfaces vary by device, OS, region and version.
 
 This repository contains the NanoMouse product overview, privacy policies and license.
 
@@ -79,13 +79,13 @@ Plain text can be inserted through the keyboard. Rich text, images and files dep
 
 ## Free, local and cloud AI
 
-Local typing and correction do not require a NanoMouse cloud membership or cloud allowance. Free registered accounts receive seven daily cloud AI requests, resetting on Beijing time and shared across applicable tasks. Active paid subscribers use Pro access and a subscription-period allowance. On clients 3.4.7 and earlier, free-account requests after the first seven follow legacy permissions and limits; paid subscribers consistently use Pro rules.
+Local typing and correction do not require a NanoMouse cloud membership or cloud allowance. Free registered accounts receive seven daily cloud AI requests, resetting on Beijing time and shared across applicable tasks. Active paid subscribers use Pro access and a subscription-period allowance.
 
 Models and services can change with account eligibility and configuration. Supported bring-your-own-key direct connections are billed by the provider and do not consume the NanoMouse cloud allowance. Check the account and purchase screens for current entitlement and pricing.
 
 ## Data and privacy
 
-Local input, local correction, iCloud synchronization and online AI are separate features. Cross-Apple-ID clipboard channels require accepted invitations and do not automatically share every private cell. The main app handles microphone recording. Cloud AI tasks process the relevant text, images or audio through the selected service.
+Local input, local correction, iCloud synchronization and online AI are separate features. Cross-Apple-ID clipboard channels require accepted invitations and do not automatically share every private cell. Cloud AI processes the text, images or audio you submit.
 
 [Privacy Policy](./PRIVACY_EN.md) · [隐私政策](./PRIVACY.md)
 
